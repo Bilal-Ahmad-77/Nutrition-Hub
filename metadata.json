@@ -1,0 +1,12 @@
+{
+  "name": "Nutrition Hub",
+  "description": "A retro-futuristic personal nutrition and health management portal with glitch-art aesthetics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI_CHRONIC_CARE",
+    "MEDICAL_NODE_MAPPING",
+    "BIO_METRIC_PROFILING"
+  ]
+}
